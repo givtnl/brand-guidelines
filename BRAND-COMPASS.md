@@ -1,5 +1,7 @@
 # Givt brand compass
 
+**Maintainers (agents):** Editorial source of truth for this file. After any edit, copy the full file to `skills/brand-compass/references/compass.md`. See `AGENTS.md`.
+
 Source: Brand compass briefing with Harmke (Jul 2026), based on the earlier positioning workshop. Use this as the foundation for messaging, campaigns, product decisions, and tone. Prefer approachable, simple wording—not fancy or corporate.
 
 **Open polish (from the briefing):** Org pitch “week after week” reads church-heavy—prefer wording that also fits charities. Giver pitch should weave “giving together” (community, events, friends, kids) into the story rather than a bolted-on Givt4Kids line.

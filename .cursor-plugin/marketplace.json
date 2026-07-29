@@ -1,0 +1,17 @@
+{
+  "name": "givt-brand-marketplace",
+  "owner": {
+    "name": "Givt"
+  },
+  "metadata": {
+    "description": "Givt brand guidelines and tone of voice for AI agents"
+  },
+  "plugins": [
+    {
+      "name": "givt-brand",
+      "source": "./",
+      "description": "Givt brand guidelines and tone of voice for agents",
+      "version": "1.0.0"
+    }
+  ]
+}

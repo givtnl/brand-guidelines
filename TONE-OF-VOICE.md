@@ -1,8 +1,10 @@
 # Givt tone of voice
 
+**Maintainers (agents):** Editorial source of truth for this file. After any edit, copy the full file to `skills/tone-of-voice/references/guidelines.md`. See `AGENTS.md`.
+
 **Source of truth:** Brand compass (Jul 2026) leads. Frontend `LANGUAGE.md` files (givt-app, dashboard, plugin, website) and live UI strings inform product phrasing. If they conflict, **compass wins**.
 
-For positioning, values, pitches, and proof points, also use `fetch_document("brand-compass")`.
+For positioning, values, pitches, and proof points, use the brand-compass skill or `skills/brand-compass/references/compass.md`.
 
 ## Voice in one line
 
