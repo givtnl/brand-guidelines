@@ -8,10 +8,13 @@ This repository is the Givt brand guidelines plugin. **All brand doc updates are
 |------|------|
 | `BRAND-COMPASS.md` | Editorial source of truth: positioning, audiences, values, pitches, proof points |
 | `TONE-OF-VOICE.md` | Editorial source of truth: voice, terminology, registers, copy checklist |
+| `DESIGN-RULES.md` | Source of truth: design system rules for colours, typography and components |
 | `skills/tone-of-voice/SKILL.md` | Agent workflow for copy and ToV (keep concise) |
 | `skills/tone-of-voice/references/guidelines.md` | **Must match** `TONE-OF-VOICE.md` after every ToV change |
 | `skills/brand-compass/SKILL.md` | Agent workflow for positioning and messaging |
 | `skills/brand-compass/references/compass.md` | **Must match** `BRAND-COMPASS.md` after every compass change |
+| `skills/givt-design-rules/SKILL.md` | Agent workflow for UI code (keep concise) |
+| `skills/givt-design-rules/references/design-rules.md` | **Must match** `DESIGN-RULES.md` after every design rules change |
 | `skills/write-email/SKILL.md` | Email/newsletter workflow |
 | `skills/write-email/references/templates.md` | Email templates (skill-owned; update when ToV/email rules change) |
 | `skills/write-email/examples.md` | Before/after examples (skill-owned; update when ToV rules change) |
@@ -21,7 +24,7 @@ This repository is the Givt brand guidelines plugin. **All brand doc updates are
 
 **Conflict rule:** Brand compass wins over frontend `LANGUAGE.md` files in other repos.
 
-**Out of scope until assets exist:** colors, typography, logos, visual identity skill.
+Colors, typography and components are covered by `DESIGN-RULES.md` and the givt-design-rules skill. **Out of scope until assets exist:** logos.
 
 ## Mandatory sync mappings
 
@@ -31,6 +34,7 @@ After editing a source file, copy its **full body** into the reference file in t
 |--------------------------|----------------------------------------|
 | `TONE-OF-VOICE.md` | `skills/tone-of-voice/references/guidelines.md` |
 | `BRAND-COMPASS.md` | `skills/brand-compass/references/compass.md` |
+| `DESIGN-RULES.md` | `skills/givt-design-rules/references/design-rules.md` |
 
 - Copy **verbatim** from source to target (same headings, tables, lists).
 - Do not edit only the reference file—always edit root SoT first, then sync.
