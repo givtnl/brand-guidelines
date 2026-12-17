@@ -4,8 +4,8 @@ Help your AI assistant write like Givt—right tone, right words, right position
 
 This repo is a **plugin** you install in **Cursor** or **Claude Code**. After install, the assistant can use Givt's brand compass, tone of voice, and email patterns automatically when you ask it to write or review text.
 
-**Included today:** messaging and copy (positioning, tone, terminology, emails).  
-**Not included yet:** colors, fonts, logos (visual identity will be added when those assets exist).
+**Included today:** messaging and copy (positioning, tone, terminology, emails), plus design rules for colours, typography and components.  
+**Not included yet:** logos (will be added when those assets exist).
 
 ---
 
@@ -16,6 +16,7 @@ This repo is a **plugin** you install in **Cursor** or **Claude Code**. After in
 | **Tone of voice** | UI text, marketing, CTAs, Give vs donate, NL/DE/ES wording | “Review this button label for Givt tone.” |
 | **Brand compass** | Positioning, pitches, campaigns, org vs giver messaging | “How should we frame this feature for charities?” |
 | **Write email** | Newsletters, announcements, subject lines | “Draft a giver newsletter intro in Givt voice.” |
+| **Givt design rules** | Colours, typography and components in Givt UI code | “Build this form with the Givt design rules.” |
 
 Skills usually kick in when your request is about copy, brand, or email. You can also invoke them directly (see [How to use after install](#how-to-use-after-install)).
 
@@ -59,6 +60,7 @@ You need access to the `givtnl/brand-guidelines` repository on GitHub.
 your-project/.cursor/skills/tone-of-voice/
 your-project/.cursor/skills/brand-compass/
 your-project/.cursor/skills/write-email/
+your-project/.cursor/skills/givt-design-rules/
 ```
 
 Copy from this repo’s `skills/` folder. Restart or reload Cursor if skills don’t appear.
@@ -128,8 +130,8 @@ You don’t need to memorize commands. Plain language works:
 
 | Tool | Commands |
 |------|----------|
-| Claude Code | `/givt-brand:tone-of-voice` · `/givt-brand:brand-compass` · `/givt-brand:write-email` |
-| Cursor | `/tone-of-voice` · `/brand-compass` · `/write-email` |
+| Claude Code | `/givt-brand:tone-of-voice` · `/givt-brand:brand-compass` · `/givt-brand:write-email` · `/givt-brand:givt-design-rules` |
+| Cursor | `/tone-of-voice` · `/brand-compass` · `/write-email` · `/givt-design-rules` |
 
 **Tips**
 
@@ -167,6 +169,7 @@ Source documents:
 
 - `BRAND-COMPASS.md` — positioning, values, pitches
 - `TONE-OF-VOICE.md` — voice, terminology, checklist
+- `DESIGN-RULES.md`: design rules for colours, typography and components
 
 Example request in this repo: *“Update tone of voice: we now prefer X instead of Y.”*
 
@@ -185,8 +188,10 @@ skills/
   tone-of-voice/         Copy / ToV skill + references
   brand-compass/         Positioning skill + references
   write-email/             Email skill + templates + examples
+  givt-design-rules/       Design rules skill + references
 BRAND-COMPASS.md         Editorial source of truth
 TONE-OF-VOICE.md         Editorial source of truth
+DESIGN-RULES.md          Source of truth for design rules
 AGENTS.md                Maintainer rules for agents editing this repo
 ```
 
